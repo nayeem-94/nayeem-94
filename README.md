@@ -51,7 +51,7 @@ AI-powered application for generating notes and quizzes from study materials.
 
 <div align="center">
 
-[![Codeforces](https://img.shields.io/badge/Codeforces-1206%2B-blue?style=for-the-badge&logo=codeforces)](https://codeforces.com/profile/Nayeem_11720)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1249%2B-blue?style=for-the-badge&logo=codeforces)](https://codeforces.com/profile/Nayeem_11720)
 [![CodeChef](https://img.shields.io/badge/CodeChef-2★-brown?style=for-the-badge&logo=codechef)](https://www.codechef.com/users/nayeem_94)
 [![AtCoder](https://img.shields.io/badge/AtCoder-506%2B-brown?style=for-the-badge&logo=atcoder)](https://atcoder.jp/users/nayeem_94)
 
